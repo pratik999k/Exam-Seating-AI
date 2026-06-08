@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+.env
+
+__pycache__/
+*.pyc
+
+.DS_Store__pycache__/
+*.pyc
+backend/reports/*.pdf
+frontend/exam-seating/dist/
+frontend/exam-seating/node_modules/
+stop-project.bat
